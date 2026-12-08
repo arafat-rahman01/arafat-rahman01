@@ -1,134 +1,47 @@
-# 👋 Hi, I'm Arafat
+# Hi there, I'm Arafat 👋
 
-🎓 3rd-year CSE student at **Chandpur Science and Technology University**  
-💻 Passionate about **Problem Solving, Algorithms & Backend Development**  
-🚀 Focused on becoming a **Skilled Software Engineer**  
-🌱 Currently exploring **MERN Stack & Advanced DSA**
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=arafat-rahman01&label=Profile%20Views&color=0e75b6&style=flat" />
-</p>
+🎓 3rd Year CSE Student at Chandpur Science and Technology University
+💻 Interested in Problem Solving & Software Development
+🚀 Aspiring Software Engineer
+🌱 Currently Learning MERN Stack & Advanced DSA
 
 ---
 
-## 🔥 GitHub Overview
+### 🛠️ Tech Stack
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=arafat-rahman01&theme=tokyonight" />
-</p>
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=cpp,java,python,js,react,nodejs,express,mongodb,tailwind,git,github,linux,vscode](https://skillicons.dev/icons?i=cpp,java,python,js,react,nodejs,express,mongodb,tailwind,git,github,linux,vscode)" /> \</p>
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=arafat-rahman01&theme=tokyonight" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=arafat-rahman01&theme=tokyonight" />
-</p>
+### 📊 GitHub Stats
 
----
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=arafat-rahman01&show_icons=true&theme=tokyonight](https://github-readme-stats.vercel.app/api?username=arafat-rahman01\&show_icons=true\&theme=tokyonight)" height="160" />
+&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=arafat-rahman01&theme=tokyonight](https://github-readme-streak-stats.herokuapp.com/?user=arafat-rahman01\&theme=tokyonight)" height="160" />
+\</p>
 
-## 📊 Activity Graph
+### 🧠 Competitive Programming
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=arafat-rahman01&theme=tokyo-night)
+- LeetCode: [Profile](https://leetcode.com/aabrarbin851)
+- Codeforces: [Profile](https://codeforces.com/profile/Arafat_Rahman_CSE_CSTU)
 
----
+### 🚀 Projects
 
+- **TaskFlow** – Student Task & Project Management System
+- **Wanderlust** – Airbnb-inspired Web Application
+- **Simon Game** – Interactive Memory Game
 
-## 🚀 Tech Stack & Badges
+### 📫 Connect With Me
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,java,python,js,nodejs,express,mongodb,git,linux,vscode,react,tailwind" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Data%20Structures-%231F8AC0?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Algorithms-%23F7931E?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/OOP-%237D3F98?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/DBMS-%23288A9E?style=for-the-badge" />
-</p>
-
----
-
-## 🧠 Competitive Programming
-
-<p align="center">
-  <a href="https://leetcode.com/aabrarbin851">
-    <img src="https://leetcard.jacoblin.cool/aabrarbin851?theme=dark&font=Karma" />
-  </a>
-  <a href="https://codeforces.com/profile/Arafat_Rahman_CSE_CSTU">
-    <img src="https://codeforces-readme-stats.vercel.app/api/card?username=Arafat_Rahman_CSE_CSTU&theme=dark" />
-  </a>
-</p>
+\<p align="center">
+&#x20; \<a href="mailto\:aabrarbin851\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-red?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/arafat-rahman01/](https://www.linkedin.com/in/arafat-rahman01/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/arafat-rahman01](https://github.com/arafat-rahman01)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-black?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
 ---
-
-## 🛠️ Featured Projects
-
-<p align="center">
-  <a href="https://your-live-project-1.com">
-    <img src="https://via.placeholder.com/250x150.png?text=AlgoVisualizer" alt="AlgoVisualizer" style="border-radius:10px; transition: transform 0.3s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'" />
-  </a>
-  <a href="https://your-live-project-2.com">
-    <img src="https://via.placeholder.com/250x150.png?text=Student+Record+System" alt="Student Record System" style="border-radius:10px; transition: transform 0.3s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'" />
-  </a>
-  <a href="https://your-portfolio-site.com">
-    <img src="https://via.placeholder.com/250x150.png?text=Portfolio" alt="Portfolio Website" style="border-radius:10px; transition: transform 0.3s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'" />
-  </a>
-</p>
-
-> ⚡ Hover over project images to see animation (works on GitHub preview)
-
----
-
-## 🌱 Currently Learning
-
-- ⚛️ `React.js` & modern frontend  
-- 🎨 `Tailwind CSS`  
-- 🧠 Advanced **DSA (LeetCode + Codeforces)**  
-- ⚙️ Backend system design basics  
-
----
-
-## 🌗 Dark/Light Mode Switch
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Theme-Dark/Light-%23007ACC?style=for-the-badge" />
-</p>
-
-> 💡 Manual toggle: you can copy theme links from your stats & activity graph badges and change theme param (`dark` ↔ `light`)  
-
----
-
-## 🤝 Let's Connect
-
-<p align="center">
-  <a href="mailto:aabrarbin851@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-red?logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/arafat-rahman01/">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/arafat-rahman01">
-    <img src="https://img.shields.io/badge/GitHub-black?logo=github&logoColor=white" />
-  </a>
-</p>
-
----
-
-## 💡 Quote
-
-> "Code is like humor. When you have to explain it, it’s bad." – Cory House
-
----
-
-⭐ *If you like my work, consider giving a star to my repositories!*
-
----
-
-## 💡 Quote
-
-> "Code is like humor. When you have to explain it, it’s bad." – Cory House
-
----
-
-⭐ *If you like my work, consider giving a star to my repositories!*
 
