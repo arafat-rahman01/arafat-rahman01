@@ -45,6 +45,4 @@
   </a>
 </p>
 
----
 
-⭐ Thanks for visiting my profile!
